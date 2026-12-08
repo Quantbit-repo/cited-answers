@@ -1,0 +1,1097 @@
+{
+  "n_questions": 53,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.4528,
+      "recall@5": 0.7358,
+      "recall@10": 0.8113,
+      "mrr": 0.5621,
+      "missed": 10
+    },
+    "dense": {
+      "recall@1": 0.3019,
+      "recall@5": 0.566,
+      "recall@10": 0.717,
+      "mrr": 0.4202,
+      "missed": 15
+    },
+    "hybrid": {
+      "recall@1": 0.3962,
+      "recall@5": 0.717,
+      "recall@10": 0.8679,
+      "mrr": 0.5479,
+      "missed": 7
+    }
+  },
+  "per_item": {
+    "bm25": [
+      {
+        "qid": "Q001",
+        "rank": 1
+      },
+      {
+        "qid": "Q002",
+        "rank": 1
+      },
+      {
+        "qid": "Q003",
+        "rank": 1
+      },
+      {
+        "qid": "Q004",
+        "rank": null
+      },
+      {
+        "qid": "Q005",
+        "rank": 1
+      },
+      {
+        "qid": "Q006",
+        "rank": null
+      },
+      {
+        "qid": "Q007",
+        "rank": 9
+      },
+      {
+        "qid": "Q008",
+        "rank": 1
+      },
+      {
+        "qid": "Q009",
+        "rank": 4
+      },
+      {
+        "qid": "Q010",
+        "rank": 2
+      },
+      {
+        "qid": "Q011",
+        "rank": null
+      },
+      {
+        "qid": "Q012",
+        "rank": null
+      },
+      {
+        "qid": "Q013",
+        "rank": 2
+      },
+      {
+        "qid": "Q014",
+        "rank": 1
+      },
+      {
+        "qid": "Q015",
+        "rank": 2
+      },
+      {
+        "qid": "Q016",
+        "rank": null
+      },
+      {
+        "qid": "Q017",
+        "rank": 1
+      },
+      {
+        "qid": "Q018",
+        "rank": 1
+      },
+      {
+        "qid": "Q019",
+        "rank": null
+      },
+      {
+        "qid": "Q020",
+        "rank": null
+      },
+      {
+        "qid": "Q021",
+        "rank": 5
+      },
+      {
+        "qid": "Q022",
+        "rank": 1
+      },
+      {
+        "qid": "Q023",
+        "rank": 1
+      },
+      {
+        "qid": "Q024",
+        "rank": 1
+      },
+      {
+        "qid": "Q025",
+        "rank": 1
+      },
+      {
+        "qid": "Q026",
+        "rank": null
+      },
+      {
+        "qid": "Q027",
+        "rank": null
+      },
+      {
+        "qid": "Q028",
+        "rank": 1
+      },
+      {
+        "qid": "Q029",
+        "rank": 2
+      },
+      {
+        "qid": "Q030",
+        "rank": 1
+      },
+      {
+        "qid": "Q031",
+        "rank": 1
+      },
+      {
+        "qid": "Q032",
+        "rank": 4
+      },
+      {
+        "qid": "Q033",
+        "rank": 1
+      },
+      {
+        "qid": "Q034",
+        "rank": null
+      },
+      {
+        "qid": "Q035",
+        "rank": 1
+      },
+      {
+        "qid": "Q036",
+        "rank": 5
+      },
+      {
+        "qid": "Q037",
+        "rank": 4
+      },
+      {
+        "qid": "Q038",
+        "rank": 2
+      },
+      {
+        "qid": "Q039",
+        "rank": 1
+      },
+      {
+        "qid": "Q040",
+        "rank": 1
+      },
+      {
+        "qid": "Q041",
+        "rank": 5
+      },
+      {
+        "qid": "Q042",
+        "rank": 9
+      },
+      {
+        "qid": "Q043",
+        "rank": 2
+      },
+      {
+        "qid": "Q044",
+        "rank": 1
+      },
+      {
+        "qid": "Q045",
+        "rank": 6
+      },
+      {
+        "qid": "Q046",
+        "rank": 1
+      },
+      {
+        "qid": "Q047",
+        "rank": 4
+      },
+      {
+        "qid": "Q048",
+        "rank": 1
+      },
+      {
+        "qid": "Q049",
+        "rank": 2
+      },
+      {
+        "qid": "Q050",
+        "rank": 10
+      },
+      {
+        "qid": "Q051",
+        "rank": 1
+      },
+      {
+        "qid": "Q052",
+        "rank": 1
+      },
+      {
+        "qid": "Q053",
+        "rank": 5
+      }
+    ],
+    "dense": [
+      {
+        "qid": "Q001",
+        "rank": 6
+      },
+      {
+        "qid": "Q002",
+        "rank": 10
+      },
+      {
+        "qid": "Q003",
+        "rank": 3
+      },
+      {
+        "qid": "Q004",
+        "rank": 3
+      },
+      {
+        "qid": "Q005",
+        "rank": 7
+      },
+      {
+        "qid": "Q006",
+        "rank": null
+      },
+      {
+        "qid": "Q007",
+        "rank": 4
+      },
+      {
+        "qid": "Q008",
+        "rank": 1
+      },
+      {
+        "qid": "Q009",
+        "rank": 3
+      },
+      {
+        "qid": "Q010",
+        "rank": 6
+      },
+      {
+        "qid": "Q011",
+        "rank": null
+      },
+      {
+        "qid": "Q012",
+        "rank": 2
+      },
+      {
+        "qid": "Q013",
+        "rank": null
+      },
+      {
+        "qid": "Q014",
+        "rank": 1
+      },
+      {
+        "qid": "Q015",
+        "rank": null
+      },
+      {
+        "qid": "Q016",
+        "rank": null
+      },
+      {
+        "qid": "Q017",
+        "rank": 2
+      },
+      {
+        "qid": "Q018",
+        "rank": 4
+      },
+      {
+        "qid": "Q019",
+        "rank": 8
+      },
+      {
+        "qid": "Q020",
+        "rank": null
+      },
+      {
+        "qid": "Q021",
+        "rank": 1
+      },
+      {
+        "qid": "Q022",
+        "rank": 8
+      },
+      {
+        "qid": "Q023",
+        "rank": 1
+      },
+      {
+        "qid": "Q024",
+        "rank": 1
+      },
+      {
+        "qid": "Q025",
+        "rank": 1
+      },
+      {
+        "qid": "Q026",
+        "rank": null
+      },
+      {
+        "qid": "Q027",
+        "rank": null
+      },
+      {
+        "qid": "Q028",
+        "rank": 1
+      },
+      {
+        "qid": "Q029",
+        "rank": 1
+      },
+      {
+        "qid": "Q030",
+        "rank": 6
+      },
+      {
+        "qid": "Q031",
+        "rank": 1
+      },
+      {
+        "qid": "Q032",
+        "rank": 2
+      },
+      {
+        "qid": "Q033",
+        "rank": 1
+      },
+      {
+        "qid": "Q034",
+        "rank": null
+      },
+      {
+        "qid": "Q035",
+        "rank": 1
+      },
+      {
+        "qid": "Q036",
+        "rank": null
+      },
+      {
+        "qid": "Q037",
+        "rank": null
+      },
+      {
+        "qid": "Q038",
+        "rank": 3
+      },
+      {
+        "qid": "Q039",
+        "rank": 1
+      },
+      {
+        "qid": "Q040",
+        "rank": null
+      },
+      {
+        "qid": "Q041",
+        "rank": 1
+      },
+      {
+        "qid": "Q042",
+        "rank": null
+      },
+      {
+        "qid": "Q043",
+        "rank": 3
+      },
+      {
+        "qid": "Q044",
+        "rank": null
+      },
+      {
+        "qid": "Q045",
+        "rank": 4
+      },
+      {
+        "qid": "Q046",
+        "rank": 1
+      },
+      {
+        "qid": "Q047",
+        "rank": 9
+      },
+      {
+        "qid": "Q048",
+        "rank": 1
+      },
+      {
+        "qid": "Q049",
+        "rank": 2
+      },
+      {
+        "qid": "Q050",
+        "rank": 4
+      },
+      {
+        "qid": "Q051",
+        "rank": 1
+      },
+      {
+        "qid": "Q052",
+        "rank": 2
+      },
+      {
+        "qid": "Q053",
+        "rank": null
+      }
+    ],
+    "hybrid": [
+      {
+        "qid": "Q001",
+        "rank": 2
+      },
+      {
+        "qid": "Q002",
+        "rank": 1
+      },
+      {
+        "qid": "Q003",
+        "rank": 2
+      },
+      {
+        "qid": "Q004",
+        "rank": 7
+      },
+      {
+        "qid": "Q005",
+        "rank": 3
+      },
+      {
+        "qid": "Q006",
+        "rank": null
+      },
+      {
+        "qid": "Q007",
+        "rank": 2
+      },
+      {
+        "qid": "Q008",
+        "rank": 1
+      },
+      {
+        "qid": "Q009",
+        "rank": 2
+      },
+      {
+        "qid": "Q010",
+        "rank": 3
+      },
+      {
+        "qid": "Q011",
+        "rank": 7
+      },
+      {
+        "qid": "Q012",
+        "rank": 1
+      },
+      {
+        "qid": "Q013",
+        "rank": 5
+      },
+      {
+        "qid": "Q014",
+        "rank": 1
+      },
+      {
+        "qid": "Q015",
+        "rank": 2
+      },
+      {
+        "qid": "Q016",
+        "rank": null
+      },
+      {
+        "qid": "Q017",
+        "rank": 1
+      },
+      {
+        "qid": "Q018",
+        "rank": 2
+      },
+      {
+        "qid": "Q019",
+        "rank": 8
+      },
+      {
+        "qid": "Q020",
+        "rank": null
+      },
+      {
+        "qid": "Q021",
+        "rank": 1
+      },
+      {
+        "qid": "Q022",
+        "rank": 3
+      },
+      {
+        "qid": "Q023",
+        "rank": 1
+      },
+      {
+        "qid": "Q024",
+        "rank": 1
+      },
+      {
+        "qid": "Q025",
+        "rank": 1
+      },
+      {
+        "qid": "Q026",
+        "rank": null
+      },
+      {
+        "qid": "Q027",
+        "rank": null
+      },
+      {
+        "qid": "Q028",
+        "rank": 1
+      },
+      {
+        "qid": "Q029",
+        "rank": 1
+      },
+      {
+        "qid": "Q030",
+        "rank": 2
+      },
+      {
+        "qid": "Q031",
+        "rank": 1
+      },
+      {
+        "qid": "Q032",
+        "rank": 2
+      },
+      {
+        "qid": "Q033",
+        "rank": 1
+      },
+      {
+        "qid": "Q034",
+        "rank": null
+      },
+      {
+        "qid": "Q035",
+        "rank": 1
+      },
+      {
+        "qid": "Q036",
+        "rank": 9
+      },
+      {
+        "qid": "Q037",
+        "rank": 10
+      },
+      {
+        "qid": "Q038",
+        "rank": 1
+      },
+      {
+        "qid": "Q039",
+        "rank": 1
+      },
+      {
+        "qid": "Q040",
+        "rank": null
+      },
+      {
+        "qid": "Q041",
+        "rank": 1
+      },
+      {
+        "qid": "Q042",
+        "rank": 10
+      },
+      {
+        "qid": "Q043",
+        "rank": 2
+      },
+      {
+        "qid": "Q044",
+        "rank": 4
+      },
+      {
+        "qid": "Q045",
+        "rank": 3
+      },
+      {
+        "qid": "Q046",
+        "rank": 1
+      },
+      {
+        "qid": "Q047",
+        "rank": 6
+      },
+      {
+        "qid": "Q048",
+        "rank": 1
+      },
+      {
+        "qid": "Q049",
+        "rank": 2
+      },
+      {
+        "qid": "Q050",
+        "rank": 5
+      },
+      {
+        "qid": "Q051",
+        "rank": 1
+      },
+      {
+        "qid": "Q052",
+        "rank": 1
+      },
+      {
+        "qid": "Q053",
+        "rank": 6
+      }
+    ]
+  },
+  "chunking_ablation": {
+    "recall@1": 0.5667,
+    "recall@5": 0.8,
+    "recall@10": 0.8333,
+    "mrr": 0.662,
+    "chunks": 1977
+  },
+  "answers": {
+    "n": 25,
+    "refusals": 1,
+    "accuracy": 0.6,
+    "detail": [
+      {
+        "qid": "Q001",
+        "refused": false,
+        "correct": true,
+        "citations": [],
+        "answer": "The primary computational cost associated with using ranking models based on deep language models (LMs) is that they increase computational cost by orders of magnitude over prior approaches because they must feed each query\u2013document pair through a massive neural network to compute a single relevance"
+      },
+      {
+        "qid": "Q002",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1",
+          "doc p.1"
+        ],
+        "answer": "Large pre-trained language models have been shown to store factual knowledge in their parameters, but their ability to access and precisely manipulate knowledge is still limited [doc p.1]. Additionally, such models cannot easily expand or revise their memory, cannot straightforwardly provide insight"
+      },
+      {
+        "qid": "Q003",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The proposed method is to pivot through Hypothetical Document Embeddings (HyDE). [doc p.1]"
+      },
+      {
+        "qid": "Q004",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.18",
+          "doc p.6"
+        ],
+        "answer": "Large language models can be easily distracted by irrelevant context [doc p.18]. Additionally, they struggle to retrieve and use information from the middle of their input contexts in the multi-document question answering task [doc p.6]."
+      },
+      {
+        "qid": "Q005",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.2"
+        ],
+        "answer": "Existing approaches using pre-trained language models, possibly augmented with external background knowledge, tend to struggle with effective simplification and explanation [doc p.2]."
+      },
+      {
+        "qid": "Q006",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.1",
+          "doc p.1"
+        ],
+        "answer": "The primary limitation of current knowledge-intensive tasks is that large pre-trained language models' ability to access and precisely manipulate knowledge is still limited, causing their performance to lag behind task-specific architectures on these tasks [doc p.1]. Additionally, large language mod"
+      },
+      {
+        "qid": "Q007",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "re-ranking and late-interaction based models [doc p.1]"
+      },
+      {
+        "qid": "Q008",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The new single-model state-of-the-art BLEU score achieved on the WMT 2014 English-to-French translation task is 41.8 [doc p.1]."
+      },
+      {
+        "qid": "Q009",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.2"
+        ],
+        "answer": "The non-parametric memory component in this retrieval-augmented generation model is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever [doc p.2]."
+      },
+      {
+        "qid": "Q010",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "Noam proposed scaled dot-product attention [doc p.1]."
+      },
+      {
+        "qid": "Q011",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.8",
+          "doc p.5"
+        ],
+        "answer": "Traditional BERT-based models require significantly more FLOPs per query than ColBERT; for example, at k = 10, BERT requires nearly 180\u00d7 more FLOPs than ColBERT, and this gap grows to 13,900\u00d7 at k = 1000 and 23,000\u00d7 at k = 2000 [doc p.8]. Additionally, while existing neural rankers (especially BERT-"
+      },
+      {
+        "qid": "Q012",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "They cannot easily expand or revise their memory, can't straightforwardly provide insight into their predictions, and may produce \"hallucinations\" [doc p.1]."
+      },
+      {
+        "qid": "Q013",
+        "refused": false,
+        "correct": false,
+        "citations": [],
+        "answer": "Dense retrieval (Lee et al., 2019; Karpukhin et al., 2020) has been shown successful across tasks like web search, question answering, and fact verification [4]."
+      },
+      {
+        "qid": "Q014",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The primary mechanism used by these conversational interfaces to process long documents is prompting, where all relevant task specification and data are formatted as a textual input context, and the model returns a generated text completion [doc p.1]."
+      },
+      {
+        "qid": "Q015",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "Llion was responsible for the initial codebase and efficient inference [doc p.1]."
+      },
+      {
+        "qid": "Q016",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.7",
+          "doc p.3"
+        ],
+        "answer": "KNRM, Duet, fastText+ConvKNRM, BERTbase, BERTlarge, and ColBERT are mentioned as neural ranking models in the passages [doc p.7][doc p.3]."
+      },
+      {
+        "qid": "Q017",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "Pre-trained Transformer models like BERT [doc p.1]."
+      },
+      {
+        "qid": "Q018",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The MS-MARCO collection (Bajaj et al., 2016) is cited as the most commonly used dataset in transfer learning setups where dense retrievers are trained on a high-resource dataset and then evaluated on queries from new tasks [doc p.1]."
+      },
+      {
+        "qid": "Q019",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.2",
+          "doc p.7",
+          "doc p.2"
+        ],
+        "answer": "Placing relevant information in the middle of an input context causes model performance to degrade significantly compared to when the information is at the beginning or end [doc p.2]. This results in a U-shaped performance curve where models exhibit primacy bias (highest performance at the start) an"
+      },
+      {
+        "qid": "Q020",
+        "refused": true,
+        "correct": false,
+        "citations": [],
+        "answer": "NOT_IN_DOCUMENTS"
+      },
+      {
+        "qid": "Q021",
+        "refused": false,
+        "correct": true,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The quadratic increase in memory and compute occurs because Transformers require resources that scale quadratically with sequence length [doc p.1]."
+      },
+      {
+        "qid": "Q022",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.1"
+        ],
+        "answer": "The primary focus of RAG research during the early stage was enhancing language models by incorporating additional knowledge through Pre-Training Models (PTM). [doc p.1]"
+      },
+      {
+        "qid": "Q023",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.3"
+        ],
+        "answer": "Existing LS models often struggle to carry out effective linguistic simplification because their ability is significantly impacted by the degree to which the target, human-authored lay summaries in the training data have been simplified. [doc p.3]"
+      },
+      {
+        "qid": "Q024",
+        "refused": false,
+        "correct": false,
+        "citations": [
+          "doc p.2"
+        ],
+        "answer": "The inherent sequential nature of computation, where hidden states are generated as a function of the previous hidden state and the input for each position, precludes parallelization within training examples. [doc p.2]"
+      },
+      {
+        "qid": "Q025",
+        "refused": false,
+        "correct": true,
+        "citations": [],
+        "answer": "ColBERT employs embedding-based representations of queries and documents and directly models local interactions (i.e., fine-granular relationships) between their contents [1]."
+      }
+    ]
+  },
+  "ood": {
+    "n": 20,
+    "refusal_rate": 1.0,
+    "detail": [
+      {
+        "question": "What is the capital city of Peru?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.49
+      },
+      {
+        "question": "Who won the 1994 football world cup?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.463
+      },
+      {
+        "question": "How do I bake sourdough bread at home?",
+        "refused": true,
+        "gate": "low_similarity",
+        "confidence": 0.441
+      },
+      {
+        "question": "What is the boiling point of mercury?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.544
+      },
+      {
+        "question": "Which planet has the most moons?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.457
+      },
+      {
+        "question": "What is the population of Lagos in 2026?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.491
+      },
+      {
+        "question": "How do I change a car tyre safely?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.455
+      },
+      {
+        "question": "What year did the Berlin Wall fall?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.474
+      },
+      {
+        "question": "What is the best fertiliser for cassava?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.485
+      },
+      {
+        "question": "Who wrote the novel Things Fall Apart?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.541
+      },
+      {
+        "question": "How many bones are in the human hand?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.521
+      },
+      {
+        "question": "What is the exchange rate of the naira today?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.519
+      },
+      {
+        "question": "Which country has the largest rainforest?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.491
+      },
+      {
+        "question": "How do I renew a passport in Ghana?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.5
+      },
+      {
+        "question": "What is the average rainfall in Nairobi?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.49
+      },
+      {
+        "question": "Who invented the telephone?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.507
+      },
+      {
+        "question": "What are the symptoms of vitamin D deficiency in adults?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.487
+      },
+      {
+        "question": "How long should I boil an egg?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.488
+      },
+      {
+        "question": "What is the deepest ocean trench?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.496
+      },
+      {
+        "question": "Which programming language is fastest for web servers?",
+        "refused": true,
+        "gate": "model_refusal",
+        "confidence": 0.587
+      }
+    ]
+  },
+  "groundedness": {
+    "audited": 7,
+    "mean_unsupported_rate": 0.1429,
+    "detail": [
+      {
+        "qid": "Q002",
+        "unsupported_rate": 0.0,
+        "n_sentences": 2
+      },
+      {
+        "qid": "Q003",
+        "unsupported_rate": 0.0,
+        "n_sentences": 1
+      },
+      {
+        "qid": "Q004",
+        "unsupported_rate": 1.0,
+        "n_sentences": 2
+      },
+      {
+        "qid": "Q005",
+        "unsupported_rate": 0.0,
+        "n_sentences": 1
+      },
+      {
+        "qid": "Q006",
+        "unsupported_rate": 0.0,
+        "n_sentences": 2
+      },
+      {
+        "qid": "Q007",
+        "unsupported_rate": 0.0,
+        "n_sentences": 1
+      },
+      {
+        "qid": "Q008",
+        "unsupported_rate": 0.0,
+        "n_sentences": 1
+      }
+    ]
+  },
+  "chunking_ablation_comparable": {
+    "criterion": "same document and page within 1",
+    "n": 30,
+    "primary_bm25": {
+      "recall@1": 0.5667,
+      "recall@5": 0.8333,
+      "recall@10": 0.9,
+      "mrr": 0.6696
+    },
+    "fixed400_bm25": {
+      "recall@1": 0.5667,
+      "recall@5": 0.8,
+      "recall@10": 0.8333,
+      "mrr": 0.662
+    },
+    "primary_hybrid": {
+      "recall@1": 0.6333,
+      "recall@5": 0.8333,
+      "recall@10": 0.9,
+      "mrr": 0.7184
+    }
+  }
+}

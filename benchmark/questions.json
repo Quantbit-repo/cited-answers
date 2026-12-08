@@ -1,0 +1,426 @@
+[
+  {
+    "question": "What is the primary computational cost associated with using ranking models based on deep language models for document retrieval?",
+    "answer": "orders of magnitude",
+    "gold_chunk": "2004.12832_p001_c0000",
+    "doc_id": "2004.12832",
+    "page": 1,
+    "qid": "Q001"
+  },
+  {
+    "question": "What limitation does the passage identify regarding large pre-trained language models' ability to access and manipulate factual knowledge?",
+    "answer": "Their ability to access and precisely manipulate knowledge is still limited",
+    "gold_chunk": "2005.11401_p001_c0000",
+    "doc_id": "2005.11401",
+    "page": 1,
+    "qid": "Q002"
+  },
+  {
+    "question": "What is the proposed method for creating effective fully zero-shot dense retrieval systems?",
+    "answer": "Hypothetical Document Embeddings (HyDE)",
+    "gold_chunk": "2212.10496_p001_c0000",
+    "doc_id": "2212.10496",
+    "page": 1,
+    "qid": "Q003"
+  },
+  {
+    "question": "What is the primary challenge associated with Large Language Models?",
+    "answer": "hallucination",
+    "gold_chunk": "2312.10997_p001_c0000",
+    "doc_id": "2312.10997",
+    "page": 1,
+    "qid": "Q004"
+  },
+  {
+    "question": "Which existing approaches struggle with effective simplification and explanation?",
+    "answer": "Existing approaches using pre-trained language models",
+    "gold_chunk": "2402.13498_p002_c0001",
+    "doc_id": "2402.13498",
+    "page": 2,
+    "qid": "Q005"
+  },
+  {
+    "question": "What is the primary limitation of current knowledge-intensive tasks?",
+    "answer": "Their performance lags behind task-speci\ufb01c architectures.",
+    "gold_chunk": "2005.11401_p001_c0001",
+    "doc_id": "2005.11401",
+    "page": 1,
+    "qid": "Q006"
+  },
+  {
+    "question": "Which retrieval system architecture achieved the best zero-shot performance on the BEIR benchmark?",
+    "answer": "re-ranking and late-interaction",
+    "gold_chunk": "2104.08663_p001_c0001",
+    "doc_id": "2104.08663",
+    "page": 1,
+    "qid": "Q007"
+  },
+  {
+    "question": "What is the new single-model state-of-the-art BLEU score achieved on the WMT 2014 English-to-French translation task?",
+    "answer": "41.8",
+    "gold_chunk": "1706.03762_p001_c0002",
+    "doc_id": "1706.03762",
+    "page": 1,
+    "qid": "Q008"
+  },
+  {
+    "question": "What is the non-parametric memory component in this retrieval-augmented generation model?",
+    "answer": "a dense vector index of Wikipedia",
+    "gold_chunk": "2005.11401_p001_c0002",
+    "doc_id": "2005.11401",
+    "page": 1,
+    "qid": "Q009"
+  },
+  {
+    "question": "Who proposed scaled dot-product attention?",
+    "answer": "Noam",
+    "gold_chunk": "1706.03762_p001_c0003",
+    "doc_id": "1706.03762",
+    "page": 1,
+    "qid": "Q010"
+  },
+  {
+    "question": "What is the computational cost per query in terms of FLOPs compared to traditional methods?",
+    "answer": "four orders-of-magnitude fewer",
+    "gold_chunk": "2004.12832_p001_c0003",
+    "doc_id": "2004.12832",
+    "page": 1,
+    "qid": "Q011"
+  },
+  {
+    "question": "What are the main limitations of pre-trained neural language models?",
+    "answer": "They cannot easily expand or revise their memory",
+    "gold_chunk": "2005.11401_p001_c0003",
+    "doc_id": "2005.11401",
+    "page": 1,
+    "qid": "Q012"
+  },
+  {
+    "question": "Which method is described as having been shown successful across tasks like web search and question answering?",
+    "answer": "semantic embedding similarities",
+    "gold_chunk": "2212.10496_p001_c0003",
+    "doc_id": "2212.10496",
+    "page": 1,
+    "qid": "Q013"
+  },
+  {
+    "question": "What is the primary mechanism used by these conversational interfaces to process long documents?",
+    "answer": "prompting",
+    "gold_chunk": "2307.03172_p001_c0003",
+    "doc_id": "2307.03172",
+    "page": 1,
+    "qid": "Q014"
+  },
+  {
+    "question": "Who was responsible for the initial codebase and efficient inference of the model variants?",
+    "answer": "Llion",
+    "gold_chunk": "1706.03762_p001_c0004",
+    "doc_id": "1706.03762",
+    "page": 1,
+    "qid": "Q015"
+  },
+  {
+    "question": "Which neural ranking model is mentioned in the passage?",
+    "answer": "DRMM",
+    "gold_chunk": "2004.12832_p001_c0004",
+    "doc_id": "2004.12832",
+    "page": 1,
+    "qid": "Q016"
+  },
+  {
+    "question": "What type of neural retrieval systems have become popular recently?",
+    "answer": "pre-trained Transformer models like BERT",
+    "gold_chunk": "2104.08663_p001_c0004",
+    "doc_id": "2104.08663",
+    "page": 1,
+    "qid": "Q017"
+  },
+  {
+    "question": "Which specific research work is cited as an alternative to zero-shot dense retrieval?",
+    "answer": "MS-MARCO",
+    "gold_chunk": "2212.10496_p001_c0004",
+    "doc_id": "2212.10496",
+    "page": 1,
+    "qid": "Q018"
+  },
+  {
+    "question": "What is the primary effect of placing relevant information in the middle of an input context?",
+    "answer": "performance degrades significantly",
+    "gold_chunk": "2307.03172_p001_c0004",
+    "doc_id": "2307.03172",
+    "page": 1,
+    "qid": "Q019"
+  },
+  {
+    "question": "What is the primary metric being compared in Figure 1?",
+    "answer": "MRR@10",
+    "gold_chunk": "2004.12832_p001_c0006",
+    "doc_id": "2004.12832",
+    "page": 1,
+    "qid": "Q020"
+  },
+  {
+    "question": "What is the quadratic increase in memory and compute required for language models with long sequences?",
+    "answer": "quadratically",
+    "gold_chunk": "2307.03172_p001_c0005",
+    "doc_id": "2307.03172",
+    "page": 1,
+    "qid": "Q021"
+  },
+  {
+    "question": "What was the primary focus of RAG research during the early stage?",
+    "answer": "Refining pre-training techniques",
+    "gold_chunk": "2312.10997_p001_c0005",
+    "doc_id": "2312.10997",
+    "page": 1,
+    "qid": "Q022"
+  },
+  {
+    "question": "Which specific linguistic simplification challenge does the passage identify as a primary issue for existing LS models?",
+    "answer": "overly complex target summaries",
+    "gold_chunk": "2402.13498_p003_c0006",
+    "doc_id": "2402.13498",
+    "page": 3,
+    "qid": "Q023"
+  },
+  {
+    "question": "What is the primary reason for the inability to parallelize training examples within a sequence?",
+    "answer": "Memory constraints limit batching across examples.",
+    "gold_chunk": "1706.03762_p002_c0006",
+    "doc_id": "1706.03762",
+    "page": 2,
+    "qid": "Q024"
+  },
+  {
+    "question": "Which ranking model uses embedding-based representations of queries and documents to directly model local interactions between their contents?",
+    "answer": "ColBERT",
+    "gold_chunk": "2004.12832_p001_c0007",
+    "doc_id": "2004.12832",
+    "page": 1,
+    "qid": "Q025"
+  },
+  {
+    "question": "What is the primary method used for finding top-K documents in this research?",
+    "answer": "Maximum Inner Product Search (MIPS)",
+    "gold_chunk": "2005.11401_p002_c0006",
+    "doc_id": "2005.11401",
+    "page": 2,
+    "qid": "Q026"
+  },
+  {
+    "question": "What is the main topic of the passage?",
+    "answer": "PubMed Articles",
+    "gold_chunk": "2104.08663_p002_c0007",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q027"
+  },
+  {
+    "question": "What is the primary learning objective of text (chunk) encoders?",
+    "answer": "encode document-document similarity into inner-product",
+    "gold_chunk": "2212.10496_p001_c0006",
+    "doc_id": "2212.10496",
+    "page": 1,
+    "qid": "Q028"
+  },
+  {
+    "question": "Which architectural feature does the proposed Transformer model use to draw global dependencies?",
+    "answer": "attention mechanism",
+    "gold_chunk": "1706.03762_p002_c0007",
+    "doc_id": "1706.03762",
+    "page": 2,
+    "qid": "Q029"
+  },
+  {
+    "question": "What are the three main research paradigms that this paper summarizes?",
+    "answer": "Retrieval, Generation, and Augmentation",
+    "gold_chunk": "2312.10997_p001_c0007",
+    "doc_id": "2312.10997",
+    "page": 1,
+    "qid": "Q030"
+  },
+  {
+    "question": "What architectural feature allows the Transformer to achieve significantly more parallelization than traditional sequential models?",
+    "answer": "an attention mechanism",
+    "gold_chunk": "1706.03762_p002_c0008",
+    "doc_id": "1706.03762",
+    "page": 2,
+    "qid": "Q031"
+  },
+  {
+    "question": "How do LLMs evaluate automatically generated text?",
+    "answer": "given appropriate hand-crafted instructions",
+    "gold_chunk": "2402.13498_p004_c0010",
+    "doc_id": "2402.13498",
+    "page": 4,
+    "qid": "Q032"
+  },
+  {
+    "question": "What type of memory components are pre-trained and pre-loaded with extensive knowledge?",
+    "answer": "parametric and non-parametric memory",
+    "gold_chunk": "2005.11401_p002_c0009",
+    "doc_id": "2005.11401",
+    "page": 2,
+    "qid": "Q033"
+  },
+  {
+    "question": "Which specific text type is mentioned as being evaluated in the passage?",
+    "answer": "news articles",
+    "gold_chunk": "2104.08663_p002_c0010",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q034"
+  },
+  {
+    "question": "What are the three main stages involved in the technology tree of RAG research?",
+    "answer": "pre-training, fine-tuning, and inference",
+    "gold_chunk": "2312.10997_p002_c0010",
+    "doc_id": "2312.10997",
+    "page": 2,
+    "qid": "Q035"
+  },
+  {
+    "question": "Which specific interaction type is described as 'Late Interaction'?",
+    "answer": "ColBERT",
+    "gold_chunk": "2004.12832_p002_c0011",
+    "doc_id": "2004.12832",
+    "page": 2,
+    "qid": "Q036"
+  },
+  {
+    "question": "How does the passage describe the performance of RAG models compared to specialized pre-training objectives on TriviaQA?",
+    "answer": "strongly outperform recent approaches",
+    "gold_chunk": "2005.11401_p002_c0010",
+    "doc_id": "2005.11401",
+    "page": 2,
+    "qid": "Q037"
+  },
+  {
+    "question": "Which approach consistently outperforms others on all datasets?",
+    "answer": "re-ranking",
+    "gold_chunk": "2104.08663_p002_c0011",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q038"
+  },
+  {
+    "question": "How does urbo's performance on the multidocument question task compare to its performance when predicting without any documents?",
+    "answer": "lower",
+    "gold_chunk": "2307.03172_p002_c0010",
+    "doc_id": "2307.03172",
+    "page": 2,
+    "qid": "Q039"
+  },
+  {
+    "question": "What specific technologies are identified as integral to the RAG process?",
+    "answer": "Retrieval, Generation, and Augmentation",
+    "gold_chunk": "2312.10997_p002_c0011",
+    "doc_id": "2312.10997",
+    "page": 2,
+    "qid": "Q040"
+  },
+  {
+    "question": "What does the method require to obtain background knowledge?",
+    "answer": "zero-shot prompting of LLMs",
+    "gold_chunk": "2402.13498_p005_c0012",
+    "doc_id": "2402.13498",
+    "page": 5,
+    "qid": "Q041"
+  },
+  {
+    "question": "How does the non-parametric memory in this model update its knowledge?",
+    "answer": "as the world changes",
+    "gold_chunk": "2005.11401_p002_c0011",
+    "doc_id": "2005.11401",
+    "page": 2,
+    "qid": "Q042"
+  },
+  {
+    "question": "Which specific model characteristic causes it to struggle with retrieving matching tokens that occur in the middle of its input context?",
+    "answer": "U-shaped performance curve",
+    "gold_chunk": "2307.03172_p002_c0011",
+    "doc_id": "2307.03172",
+    "page": 2,
+    "qid": "Q043"
+  },
+  {
+    "question": "What is the primary focus of Section III?",
+    "answer": "Optimization methods in retrieval",
+    "gold_chunk": "2312.10997_p002_c0012",
+    "doc_id": "2312.10997",
+    "page": 2,
+    "qid": "Q044"
+  },
+  {
+    "question": "Which specific retrieval system was introduced to evaluate zero-shot capabilities?",
+    "answer": "BEIR",
+    "gold_chunk": "2104.08663_p002_c0013",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q045"
+  },
+  {
+    "question": "What is the output dimension of the model's sub-layers?",
+    "answer": "512",
+    "gold_chunk": "1706.03762_p003_c0014",
+    "doc_id": "1706.03762",
+    "page": 3,
+    "qid": "Q046"
+  },
+  {
+    "question": "Which dataset is the BEIR benchmark described as the first broad, zero-shot information retrieval benchmark?",
+    "answer": "MultiReQA",
+    "gold_chunk": "2104.08663_p002_c0014",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q047"
+  },
+  {
+    "question": "What metric learning techniques were introduced in the later works of this passage?",
+    "answer": "distillation",
+    "gold_chunk": "2212.10496_p002_c0014",
+    "doc_id": "2212.10496",
+    "page": 2,
+    "qid": "Q048"
+  },
+  {
+    "question": "What is the shape of the performance curve when evaluating on sequences longer than those seen during training?",
+    "answer": "U-shaped",
+    "gold_chunk": "2307.03172_p002_c0013",
+    "doc_id": "2307.03172",
+    "page": 2,
+    "qid": "Q049"
+  },
+  {
+    "question": "What stage of the RAG research paradigm does the passage describe?",
+    "answer": "Naive RAG",
+    "gold_chunk": "2312.10997_p002_c0014",
+    "doc_id": "2312.10997",
+    "page": 2,
+    "qid": "Q050"
+  },
+  {
+    "question": "Which dataset is evaluated for sentence-level answer retrieval?",
+    "answer": "ring (QA) datasets",
+    "gold_chunk": "2104.08663_p002_c0015",
+    "doc_id": "2104.08663",
+    "page": 2,
+    "qid": "Q051"
+  },
+  {
+    "question": "Which research group discovered that LLMs trained on data consisting of instructions and their execution can zero-shot generalize to perform new tasks with new instructions?",
+    "answer": "Ouyang et al.",
+    "gold_chunk": "2212.10496_p002_c0015",
+    "doc_id": "2212.10496",
+    "page": 2,
+    "qid": "Q052"
+  },
+  {
+    "question": "What are the three main steps involved in the RAG process?",
+    "answer": "Indexing, Retrieval, and Generation",
+    "gold_chunk": "2312.10997_p003_c0016",
+    "doc_id": "2312.10997",
+    "page": 3,
+    "qid": "Q053"
+  }
+]
